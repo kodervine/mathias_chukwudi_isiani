@@ -32,7 +32,7 @@ const Navbar = ({ onSearch }: Props) => {
             </Link>
           ))}
           <button onClick={onSearch} className="catalog rounded border border-ink/20 px-2 py-1 text-ink/60 hover:border-clay hover:text-clay">
-            Ctrl K
+            Search / Ctrl K
           </button>
         </nav>
         <button className="md:hidden" aria-label="Toggle menu" onClick={() => setOpen((o) => !o)}>

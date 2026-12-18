@@ -154,6 +154,13 @@ export const publications: Publication[] = [
     year: 2026,
   },
   {
+    title: 'Cemetery as a dwelling place: Space-craft, belonging, and exhuming the dead in colonial Onitsha, Nigeria',
+    authors: ISIANI,
+    venue: 'Journal of Social History (advance article), shag060',
+    type: 'Article',
+    year: 2026,
+  },
+  {
     title: 'The architecture of the Bight of Biafra: Spatial entanglements, by Joseph Godlewski (Routledge, 2024)',
     authors: ISIANI,
     venue: 'Journal of Postcolonial Writing',
@@ -325,6 +332,7 @@ const LINKS: [string, string][] = [
   ['infrastructural south', doi('10.1017/asr.2024.134')],
   ['everyday state', 'https://asq.africa.ufl.edu/current-issue/'],
   // ResearchGate pages, used where no publisher link was available.
+  ['cemetery as a dwelling place', doi('10.1093/jsh/shag060')],
   ['tapestry of city life', doi('10.1016/j.cities.2026.106817')],
   ['architecture of the bight', doi('10.1080/17449855.2026.2722811')],
   ['aesthetics of belonging', doi('10.1017/asr.2026.10267')],
@@ -382,7 +390,7 @@ export const SERIES = [
     id: '02',
     title: 'Architectural and visual history',
     text: 'Built form, design and visual sources as historical evidence, in Onitsha and across the continent.',
-    match: ['architecture of the bight', 'aesthetics of belonging', 'children of the soil', 'infrastructural south', 'tapestry'],
+    match: ['architecture of the bight', 'aesthetics of belonging', 'children of the soil', 'infrastructural south', 'tapestry', 'cemetery as a dwelling'],
   },
   {
     id: '03',
@@ -394,6 +402,6 @@ export const SERIES = [
     id: '04',
     title: 'Heritage and environment',
     text: 'Igbo material culture, religion and heritage preservation, with attention to the ecology of urban growth.',
-    match: ['creativity, spirituality', 'not all deities', 'no religion is superior'],
+    match: ['creativity, spirituality', 'not all deities', 'no religion is superior', 'cemetery as a dwelling'],
   },
 ];
