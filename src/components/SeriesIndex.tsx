@@ -12,7 +12,7 @@ const SeriesIndex = () => {
         const isOpen = openId === s.id;
         const related = catalogue.filter((p) =>
           s.match.some((m) => p.title.toLowerCase().includes(m)),
-        );
+        ).sort((a, b) => Number(!!b.latest) - Number(!!a.latest));
         return (
           <li key={s.id}>
             <button

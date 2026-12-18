@@ -7,6 +7,8 @@ export interface Publication {
   type: PublicationType;
   year: number | null;
   citations?: number;
+  /** Newest publication: listed first within its year and series. */
+  latest?: boolean;
 }
 
 const ISIANI = 'MC Isiani';
@@ -159,6 +161,7 @@ export const publications: Publication[] = [
     venue: 'Journal of Social History (advance article), shag060',
     type: 'Article',
     year: 2026,
+    latest: true,
   },
   {
     title: 'The architecture of the Bight of Biafra: Spatial entanglements, by Joseph Godlewski (Routledge, 2024)',

@@ -24,7 +24,7 @@ const Publications = () => {
           (type === 'All' || p.type === type) &&
           (!q || `${p.title} ${p.authors} ${p.venue}`.toLowerCase().includes(q)),
       )
-      .sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || (b.citations ?? 0) - (a.citations ?? 0));
+      .sort((a, b) => (b.year ?? 0) - (a.year ?? 0) || Number(!!b.latest) - Number(!!a.latest) || (b.citations ?? 0) - (a.citations ?? 0));
     const byYear = new Map<string, typeof shown>();
     shown.forEach((p) => {
       const key = p.year ? String(p.year) : 'n.d.';
